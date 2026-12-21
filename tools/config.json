@@ -1,0 +1,33 @@
+{
+ "n": 3233,
+ "name": "Glassblowing Technique Coach",
+ "function": "builds a timed step-by-step session plan for glassblowing practice, with rest blocks",
+ "palette": "#38bdf8",
+ "layout": "pilltop",
+ "port": 32330,
+ "defaults": [
+  8.0,
+  12.5,
+  10.0,
+  3.0
+ ],
+ "result": [
+  170.0,
+  8.5,
+  100.0,
+  41.18
+ ],
+ "inputs": [
+  "Steps in the session",
+  "Minutes per step",
+  "Rest between steps (min)",
+  "Sessions planned"
+ ],
+ "outputs": [
+  "Minutes per session",
+  "Total practice hours",
+  "Focused work (min/session)",
+  "Rest share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 8 #38bdf878 38 96 52 88 82 #38bdf880 106 40 106 32 82 #38bdf825 56 48 42 60 8Z\" fill=\"#38bdf8\"/></svg>"
+}
